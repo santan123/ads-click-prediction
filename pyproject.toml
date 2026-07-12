@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Ads_click_prediction"
+version = "0.1.0"
+dependencies = [
+  "kagglehub",
+  "pandas",
+  "seaborn",
+  "matplotlib",
+  "scikit-learn"
+]
+requires-python = ">=3.8"
+authors = [
+  {name = "Santan Dave", email = "bahdguy496@gmail.com"},
+]
+description = "A project that predict if a user clicks on an ad or not"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]

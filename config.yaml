@@ -1,0 +1,29 @@
+data:
+  path: data/raw/
+  target: click
+  features:
+    - age   
+    - gender
+    - device_type
+    - ad_position
+    - browsing_history
+    - time_of_day
+  numeric:
+    - age
+  categorical:
+    - gender
+    - device_type
+    - ad_position
+    - browsing_history
+    - time_of_day
+  test_size: 0.2
+  random_state: 42
+
+model:
+  type: SVC
+
+training:
+  cv_folds: 3
+
+paths:
+  model_path: models/trained/model.pkl

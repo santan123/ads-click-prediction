@@ -1,0 +1,8 @@
+pyproject.toml
+src/Ads_click_prediction.egg-info/PKG-INFO
+src/Ads_click_prediction.egg-info/SOURCES.txt
+src/Ads_click_prediction.egg-info/dependency_links.txt
+src/Ads_click_prediction.egg-info/requires.txt
+src/Ads_click_prediction.egg-info/top_level.txt
+src/ads_click_prediction/data/download.py
+test/test_download.py
